@@ -15,7 +15,7 @@ permalink: /privacy/
 ## 2. 다른 회사가 처리하는 정보
 게임은 아래 서비스를 씁니다. 각 회사는 자기 개인정보처리방침에 따라 기기 정보를 처리합니다.
 
-- 광고(AppLovin MAX와 연결된 광고 네트워크): 광고 식별자(Android 광고 ID, iOS에서는 추적을 허용한 경우의 IDFA), IP 주소, 기기 종류, 광고를 본 기록. 맞춤 광고는 동의 창이나 기기 설정에서 끌 수 있습니다. 광고 제거를 구매하면 광고를 보여 주지 않습니다.
+- 광고(Google AdMob과 AdMob을 통해 연결된 광고 네트워크): 광고 식별자(Android 광고 ID, iOS에서는 추적을 허용한 경우의 IDFA), IP 주소, 기기 종류, 광고를 본 기록. 맞춤 광고는 동의 창, 설정의 "광고 개인정보 설정"(동의 창이 나오는 지역), 기기 설정에서 끌 수 있습니다. 광고 제거를 구매하면 광고를 보여 주지 않습니다.
 - 분석과 오류 보고(Google Firebase): 앱 사용 기록(퍼즐을 열고 푼 기록 등), 기기 종류, 운영체제 버전, 오류 정보. 이름이나 연락처는 들어가지 않습니다.
 - 결제(Google Play, App Store): 결제는 각 스토어가 처리합니다. 게임은 카드 정보를 받지 않습니다.
 
@@ -44,7 +44,7 @@ Your progress, collection and settings are stored only on this device and are no
 ## 2. Information handled by other companies
 The game uses the services below. Each company handles device information under its own privacy policy.
 
-- Ads (AppLovin MAX and the ad networks it connects to): advertising ID (Android advertising ID; on iOS the IDFA only if you allow tracking), IP address, device type and ad views. You can turn off personalised ads in the consent screen or your device settings. Buying "Remove ads" stops ads from being shown.
+- Ads (Google AdMob and the ad networks it connects to): advertising ID (Android advertising ID; on iOS the IDFA only if you allow tracking), IP address, device type and ad views. You can turn off personalised ads in the consent screen, in Settings > "Ad privacy choices" (where the consent screen applies) or in your device settings. Buying "Remove ads" stops ads from being shown.
 - Analytics and crash reports (Google Firebase): app usage (for example which puzzles were opened and solved), device type, operating system version and error details. No name or contact details are included.
 - Payments (Google Play, App Store): payments are handled by the stores. The game never receives your card details.
 
